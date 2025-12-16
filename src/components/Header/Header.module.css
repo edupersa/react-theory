@@ -1,0 +1,18 @@
+.menu {
+  display: flex;
+  gap: 20px;
+}
+
+.menuItem {
+  text-decoration: none;
+  color: #979797;
+  font-weight: bold;
+}
+
+.menuItemActive {
+  color: #ffffff;
+}
+
+.menuItem:hover {
+  color: #ffffff;
+}
